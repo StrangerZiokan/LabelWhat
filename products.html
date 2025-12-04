@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - LabelWhat</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>LabelWhat</h1>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="story.html">Our Story</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+        <div class="mobile-nav-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <main class="products-page">
+        <div class="page-title">
+            <h1>Our Products</h1>
+            <p>Discover fashion that defies convention and celebrates individuality.</p>
+        </div>
+
+        <div class="products-container">
+            <!-- Filters Sidebar -->
+            <aside class="filters-sidebar">
+                <div class="filter-section">
+                    <h3>Search</h3>
+                    <div class="search-box">
+                        <input type="text" id="product-search" placeholder="Search products...">
+                        <button type="button"><i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <h3>Categories</h3>
+                    <ul class="filter-options">
+                        <li>
+                            <input type="checkbox" id="category-tops" class="filter-checkbox">
+                            <label for="category-tops">Tops</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="category-bottoms" class="filter-checkbox">
+                            <label for="category-bottoms">Bottoms</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="category-dresses" class="filter-checkbox">
+                            <label for="category-dresses">Dresses</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="category-outerwear" class="filter-checkbox">
+                            <label for="category-outerwear">Outerwear</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="category-accessories" class="filter-checkbox">
+                            <label for="category-accessories">Accessories</label>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="filter-section">
+                    <h3>Price Range</h3>
+                    <div class="price-range">
+                        <input type="range" id="price-slider" min="0" max="500" step="10" value="250">
+                        <div class="price-inputs">
+                            <span>$0</span>
+                            <span id="price-value">$250</span>
+                            <span>$500</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <h3>Collections</h3>
+                    <ul class="filter-options">
+                        <li>
+                            <input type="checkbox" id="collection-bold" class="filter-checkbox">
+                            <label for="collection-bold">Bold Essentials</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="collection-statement" class="filter-checkbox">
+                            <label for="collection-statement">Statement Pieces</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="collection-boundary" class="filter-checkbox">
+                            <label for="collection-boundary">Boundary Breakers</label>
+                        </li>
+                    </ul>
+                </div>
+
+                <button class="btn btn-secondary" id="clear-filters">Clear Filters</button>
+            </aside>
+
+            <!-- Products Display -->
+            <div class="products-display">
+                <div class="products-header">
+                    <div class="product-count">
+                        <p><span id="product-count">12</span> products</p>
+                    </div>
+                    <div class="sort-options">
+                        <label for="sort-select">Sort by:</label>
+                        <select id="sort-select">
+                            <option value="newest">Newest</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="name-asc">Name: A to Z</option>
+                            <option value="name-desc">Name: Z to A</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product1.jpg" alt="Bold Statement Tee">
+                            <div class="product-overlay">
+                                <a href="#" class="btn btn-secondary">Quick View</a>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Bold Statement Tee</h3>
+                            <p class="product-category">Tops</p>
+                            <p class="product-price">$45.00</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product2.jpg" alt="Boundary Pushing Jacket">
+                            <div class="product-overlay">
+                                <a href="#" class="btn btn-secondary">Quick View</a>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Boundary Pushing Jacket</h3>
+                            <p class="product-category">Outerwear</p>
+                            <p class="product-price">$120.00</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product3.jpg" alt="Defiant Denim">
+                            <div class="product-overlay">
+                                <a href="#" class="btn btn-secondary">Quick View</a>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Defiant Denim</h3>
+                            <p class="product-category">Bottoms</p>
+                            <p class="product-price">$85.00</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product4.jpg" alt="Limitless Dress">
+                            <div class="product-overlay">
+                                <a href="#" class="btn btn-secondary">Quick View</a>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Limitless Dress</h3>
+                            <p class="product-category">Dresses</p>
+                            <p class="product-price">$95.00</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product5.jpg" alt="Identity Scarf">
+                            <div class="product-overlay">
+                                <a href="#" class="btn btn-secondary">Quick View</a>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Identity Scarf</h3>
+                            <p class="product-category">Accessories</p>
+                            <p class="product-price">$35.00</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/product6.jpg" alt="Rebel Hoodie">
+                            <div class="product-overlay">
+                                <a href="#" class="btn btn-secondary">Quick View</a>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Rebel Hoodie</h3>
+                            <p class="product-category">Tops</p>
+                            <p class="product-price">$75.00</p>
+                        </div>
+                    </div>
+
+                    <!-- More products would be added here -->
+                </div>
+
+                <div class="pagination">
+                    <a href="#" class="active">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#"><i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>LabelWhat</h3>
+                <p>Fashion for the bold and the boundless.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="story.html">Our Story</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: info@labelwhat.com</p>
+                <p>Phone: +1 (555) 123-4567</p>
+                <p>Address: 123 Fashion St, Style City</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 LabelWhat. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - LabelWhat</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>LabelWhat</h1>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="story.html">Our Story</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html" class="active">FAQ</a></li>
+            </ul>
+        </nav>
+        <div class="mobile-nav-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <main class="faq-page">
+        <div class="page-title">
+            <h1>Frequently Asked Questions</h1>
+            <p>Find answers to common questions about LabelWhat.</p>
+        </div>
+
+        <div class="faq-container">
+            <div class="faq-categories">
+                <button class="category-btn active" data-category="all">All Questions</button>
+                <button class="category-btn" data-category="products">Products</button>
+                <button class="category-btn" data-category="orders">Orders & Shipping</button>
+                <button class="category-btn" data-category="returns">Returns & Exchanges</button>
+                <button class="category-btn" data-category="account">Account & Payment</button>
+            </div>
+
+            <div class="faq-search">
+                <input type="text" id="faq-search-input" placeholder="Search questions...">
+                <button type="button"><i class="fas fa-search"></i></button>
+            </div>
+
+            <div class="faq-list">
+                <!-- Products -->
+                <div class="faq-item" data-category="products">
+                    <div class="faq-question">
+                        <h3>What makes LabelWhat clothing different?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>LabelWhat designs are created to transcend traditional fashion categories and labels. Our pieces are made for individuals who want to express their authentic selves without conforming to societal expectations. We focus on quality materials, innovative designs, and inclusive sizing to ensure our clothing works for diverse body types and personal styles.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="products">
+                    <div class="faq-question">
+                        <h3>Are your products sustainable?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sustainability is one of our core values. We're committed to reducing our environmental impact through responsible sourcing, ethical manufacturing processes, and durable designs that last longer than fast fashion alternatives. We're continuously working to improve our sustainability practices and transparency about our supply chain.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="products">
+                    <div class="faq-question">
+                        <h3>How should I care for my LabelWhat clothing?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Each item comes with specific care instructions on the label. Generally, we recommend washing in cold water, hanging to dry when possible, and avoiding harsh chemicals to preserve the quality and longevity of your garments. For detailed care instructions for specific items, please refer to the product description on our website.</p>
+                    </div>
+                </div>
+
+                <!-- Orders & Shipping -->
+                <div class="faq-item" data-category="orders">
+                    <div class="faq-question">
+                        <h3>How long will it take to receive my order?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Standard shipping typically takes 3-5 business days within the continental US. International shipping times vary by location, usually between 7-14 business days. Expedited shipping options are available at checkout. Once your order ships, you'll receive a tracking number to monitor its progress.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="orders">
+                    <div class="faq-question">
+                        <h3>Do you ship internationally?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we ship to most countries worldwide. International shipping rates and delivery times vary by location. Please note that customers are responsible for any customs fees, duties, or taxes that may apply to international orders. These fees are not included in our shipping charges and will be collected by the delivery carrier or customs office.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="orders">
+                    <div class="faq-question">
+                        <h3>Can I modify or cancel my order after it's been placed?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We process orders quickly to ensure fast shipping. If you need to modify or cancel your order, please contact our customer service team immediately at support@labelwhat.com. We'll do our best to accommodate your request, but we cannot guarantee changes once an order has entered the fulfillment process.</p>
+                    </div>
+                </div>
+
+                <!-- Returns & Exchanges -->
+                <div class="faq-item" data-category="returns">
+                    <div class="faq-question">
+                        <h3>What is your return policy?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer a 30-day return policy for unworn, unwashed items with original tags attached. Returns are free for customers in the United States. To initiate a return, please visit our Returns Portal on the website or contact our customer service team. Once we receive and inspect your return, a refund will be issued to your original payment method within 5-7 business days.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="returns">
+                    <div class="faq-question">
+                        <h3>How do I exchange an item for a different size or color?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>For exchanges, we recommend placing a new order for the desired item and returning the original purchase through our standard return process. This ensures you get the new item as quickly as possible, as waiting for an exchange to process might result in the item selling out. If you prefer a direct exchange, please contact our customer service team for assistance.</p>
+                    </div>
+                </div>
+
+                <!-- Account & Payment -->
+                <div class="faq-item" data-category="account">
+                    <div class="faq-question">
+                        <h3>What payment methods do you accept?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We accept all major credit cards (Visa, Mastercard, American Express, Discover), PayPal, Apple Pay, and Google Pay. All transactions are securely processed and your payment information is never stored on our servers. We also offer installment payment options through Afterpay and Klarna at checkout.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="account">
+                    <div class="faq-question">
+                        <h3>How do I create an account?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can create an account by clicking the "Account" icon in the top right corner of our website and selecting "Sign Up." You'll need to provide your email address and create a password. Having an account allows you to track orders, save favorite items, and check out more quickly on future purchases. You can also create an account during the checkout process.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="account">
+                    <div class="faq-question">
+                        <h3>Is my personal information secure?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we take data security very seriously. Our website uses SSL encryption to protect your personal and payment information. We never share your data with third parties without your consent, and we comply with all relevant data protection regulations. For more details, please review our Privacy Policy.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="contact-cta">
+            <div class="cta-content">
+                <h2>Still Have Questions?</h2>
+                <p>Our customer service team is here to help. Reach out to us for personalized assistance.</p>
+                <a href="contact.html" class="btn btn-primary">Contact Us</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>LabelWhat</h3>
+                <p>Fashion for the bold and the boundless.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="story.html">Our Story</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: info@labelwhat.com</p>
+                <p>Phone: +1 (555) 123-4567</p>
+                <p>Address: 123 Fashion St, Style City</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 LabelWhat. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
